@@ -17,19 +17,21 @@ body{
     height: auto;
     display: block;
     margin: 0 auto;
+    padding: 20px;
 }
 
 .index{
     background-color: white;
     text-align: center;
     padding:5px 0px;
-    margin-left: 200px;
-    margin-right: 200px;
+    margin-left: 100px;
+    margin-right: 100px;
 
 }
 
 .figure{
     display: flex;
+    text-align: center;
 }
 
 .nazogazou{
