@@ -20,7 +20,7 @@ body{
     padding: 20px;
 }
 
-.index{
+.oldesu {
     background-color: white;
     text-align: center;
     padding:5px 0px;
@@ -29,16 +29,18 @@ body{
 
 }
 
-.figure{
+
+
+.figure {
     display: flex;
     text-align: center;
 }
 
 .nazogazou{
-    width: 100px;
+    width: 300px;
     height: auto;
 }
 
 .copy-right{
-    left: 20px;
+    padding-left: 100px;
 }
