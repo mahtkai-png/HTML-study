@@ -22,11 +22,11 @@ body{
     background-color: white;
     text-align: center;
     padding:5px 0px;
+    margin: 10px 40px;
 
 }
 
 .figure{
-    text-align: center;
     display: flex;
 }
 
