@@ -5,6 +5,18 @@ body{
     font-size: 100%;
 }
 
+.logo{
+     width: 300px;
+    height: auto;
+}
+
+.nazophoto{
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
 .index{
     background-color: white;
     padding: 20px 5px;
