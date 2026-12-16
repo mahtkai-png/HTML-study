@@ -21,6 +21,8 @@ body{
 .index{
     background-color: white;
     text-align: center;
+    padding:5px 0px;
+
 }
 
 .figure{
@@ -29,7 +31,7 @@ body{
 }
 
 .nazogazou{
-    width: 50px;
+    width: 100px;
     height: auto;
 }
 
